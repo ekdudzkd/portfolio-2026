@@ -1223,6 +1223,12 @@ h3 {
 .project-thumbnail-family img {
   object-position: center;
 }
+.project-thumbnail-clone {
+  background: #f4f5f7;
+}
+.project-thumbnail-clone img {
+  object-position: left top;
+}
 .project-grid-equal .placeholder-center {
   min-height: 0;
   padding-block: 12px;
@@ -1333,3 +1339,103 @@ h3 {
  .graphic-dialog-section h3 { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .graphic-work-image img { transition: none; } }
+
+/* Awards & Experience */
+.credentials-section {
+  padding-block: var(--section-space);
+}
+.credentials-section .section-top {
+  margin-bottom: 52px;
+}
+.credentials-section .section-top h2 {
+  margin-top: 15px;
+}
+.credentials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+}
+.credential-group-title {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  color: var(--color-accent);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-text);
+}
+.credential-list li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 16px;
+  padding-block: 24px;
+  border-top: 1px solid var(--color-line);
+}
+.credential-list li:first-child {
+  border-top: 0;
+}
+.credential-index {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: var(--color-muted);
+  padding-top: 5px;
+}
+.credential-title {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.3px;
+}
+.credential-title b {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+.credential-meta {
+  margin-top: 7px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+.credential-meta + .credential-meta {
+  margin-top: 2px;
+}
+.credential-desc {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--color-muted);
+}
+.credential-list li.is-credential-reveal-ready {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 1000ms ease,
+    transform 1200ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.credential-list li.is-credential-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 900px) {
+  .credentials-grid {
+    gap: 48px;
+  }
+}
+@media (max-width: 680px) {
+  .credentials-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .credentials-section .section-top {
+    margin-bottom: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .credential-list li.is-credential-reveal-ready {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,93 @@
+/* SSAFY 클론 코딩 — 상세 페이지 */
+.clone-case {
+  --gb-blue: #2f6bd8;
+  --gb-soft: #eef3fb;
+}
+/* 배경색 제거 · 한 화면에 맞춰 세로 중앙 정렬 (스크롤 없음) */
+.clone-case .gb-cover {
+  background: transparent;
+  padding-block: 0;
+}
+.clone-case #main {
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.clone-case .gb-cover h2 {
+  margin-top: 14px;
+  font-size: clamp(26px, 2.8vw, 36px);
+  letter-spacing: -0.02em;
+}
+
+.clone-summary {
+  margin-top: 16px;
+  max-width: 460px;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.clone-cover {
+  grid-template-columns: 1fr 1.1fr;
+  gap: 64px;
+  padding-block: 8px 0;
+  align-items: center;
+}
+.clone-cover .gb-meta {
+  margin-top: 30px;
+}
+
+.clone-cover-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d7deea;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(31, 55, 92, 0.16);
+}
+
+.clone-visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 34px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: var(--gb-blue);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+.clone-visit:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+.clone-visit:focus-visible {
+  outline: 2px solid var(--gb-blue);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clone-visit {
+    transition: none;
+  }
+  .clone-visit:hover {
+    transform: none;
+  }
+}
+@media (max-width: 760px) {
+  .clone-cover {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 8px 48px;
+  }
+  .clone-visit {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMPLE ACADEMY</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+  <div id="wrap">
+
+    <!-- header -->
+    <header id="header" class="header">
+      <div class="header-inner">
+
+        <!-- logo -->
+        <div class="tal">
+          <h1>
+            <a href="#" class="logo" aria-label="SAMPLE ACADEMY">
+              <span class="logo-mark"></span>
+              <span class="logo-text">SAMPLE<br />ACADEMY</span>
+            </a>
+          </h1>
+        </div>
+
+        <!-- gnb -->
+        <div class="tac">
+          <ul class="gnb">
+            <li>
+              <a href="#">마이캠퍼스</a>
+              <ul class="depth">
+                <li><a href="#">레벨&amp;장학포인트</a></li>
+                <li><a href="#">출석현황</a></li>
+                <li><a href="#">학습중 이러닝</a></li>
+                <li><a href="#">찜한 목록</a></li>
+                <li><a href="#">서류제출</a></li>
+                <li><a href="#">교육생 서약서</a></li>
+                <li><a href="#">e-book</a></li>
+                <li><a href="#">교육현황</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">강의실</a>
+              <ul class="depth">
+                <li><a href="#">라이브 바로가기</a></li>
+                <li><a href="#">내강의 다시보기</a></li>
+                <li><a href="#">전체강의 다시보기</a></li>
+                <li><a href="#">주차별 커리큘럼</a></li>
+                <li><a href="#">Quest/평가</a></li>
+                <li><a href="#">필수학습</a></li>
+                <li><a href="#">학습자료</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">커뮤니티</a>
+              <ul class="depth">
+                <li><a href="#">설문조사</a></li>
+                <li><a href="#">열린 게시판</a></li>
+                <li><a href="#">익명 게시판</a></li>
+                <li><a href="#">우리반 보기</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">HELP DESK</a>
+              <ul class="depth">
+                <li><a href="#">공지사항</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">1:1 문의</a></li>
+                <li><a href="#">학사규정</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="#">멘토링 게시판</a>
+              <ul class="depth">
+                <li><a href="#">멘토 스토리</a></li>
+                <li><a href="#">멘토링</a></li>
+                <li><a href="#">멘토링 공지사항</a></li>
+                <li><a href="#">간담회 신청</a></li>
+                <li><a href="#">간담회 정보</a></li>
+                <li><a href="#">간담회 후기</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 우측 유틸 -->
+        <div class="tar">
+          <div class="head-set">
+            <!-- 알림 -->
+            <div class="push">
+              <button type="button" class="push-btn" aria-label="알림">
+                <img class="bell-ico" src="images/bell.png" alt="알림" width="22" height="22" />
+                <span class="circle-num"><em>3</em></span>
+              </button>
+            </div>
+
+            <!-- 프로필 -->
+            <div class="profile-area">
+              <div class="profile-set">
+                <a href="#">
+                  <span class="img-area"></span>
+                  <div class="user-box">
+                    <span>1538760</span>
+                    <span><em>강다영</em>님</span>
+                  </div>
+                  <i class="profile-caret">▾</i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 바로가기 탭 -->
+        <div class="job"><a href="#"><span>JOB<br />CENTER</span></a></div>
+        <div class="git"><a href="#"><span>GITLAB</span></a></div>
+        <div class="most"><a href="#"><span>Meetup!</span></a></div>
+      </div>
+      <div class="gnb-panel" id="gnbPanel"></div>
+    </header>
+
+    <!-- main -->
+        <!-- section 1 -->
+        <section class="main-page sec1">
+          <div class="inr-c">
+            <!-- 노란 카드 -->
+            <div class="col-md n1">
+              <div class="wrap-going">
+                <header><h1>출석체크 &amp; 현황</h1><span class="more">+</span></header>
+                <div class="today">
+                  <p class="dash">–</p>
+                  <p class="month"><span class="t1">12</span>. <span class="t2">14</span></p>
+                  <p class="day">월요일</p>
+                </div>
+                <div class="btns">
+                  <div class="state3"><span>출석체크는 강의실에서<br />가능합니다.</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 파란 카드 -->
+            <div class="col-md n2">
+              <div class="wrap-lv">
+                <header>
+                  <dl><dt>장학포인트</dt><dd>200,000 P</dd></dl>
+                  <dl><dt>레벨&amp;경험치</dt><dd>2,871 EXP</dd></dl>
+                </header>
+              </div>
+
+              <div class="wrap-alert">
+                <header><h1>알림</h1><p class="total">3</p></header>
+                <div class="cont">
+                  <ul class="alert-list">
+                    <li>
+                      <span class="cate">필독</span><a href="#" class="t-dot">멘토링 공지사항에 새 글이 등록…</a><span class="date"><img class="mail-icon" src="images/envelope.png" alt="" />11.23</span>
+                    </li>
+                    <li>
+                      <span class="cate">필독</span><a href="#" class="t-dot">출석 체크 안내가 도착했습니다…</a><span class="date"><img class="mail-icon" src="images/envelope.png" alt="" />11.10</span>
+                    </li>
+                    <li>
+                      <span class="cate">필독</span><a href="#" class="t-dot">신규 학습자료가 업로드되었…</a><span class="date"><img class="mail-icon" src="images/envelope.png" alt="" />10.07</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- section 2 -->
+        <section class="main-page sec2">
+          <div class="inr-c">
+            <div class="col-md n1">
+              <div class="inner">
+                <header><h2>주차별 커리큘럼</h2><span class="more">+</span></header>
+                <div class="list-lecture">
+                  <div class="no-data-img-course-main">
+                    <p><span class="txt">주차별 커리큘럼을 준비중입니다</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md n2 quest-list">
+              <div class="inner">
+                <header><h2>Quest/평가</h2><span class="more">+</span></header>
+                <div class="quest-wrap">
+                  <ul>
+                    <li class="q_done">
+                      <span class="quest-status done">완료</span>
+                      <p><span class="quest-cate-q">Quest</span><strong class="quest-name">260626_15기_Python트랙_6회…</strong></p>
+                    </li>
+                    <li class="q_done">
+                      <span class="quest-status done">완료</span>
+                      <p><span class="quest-cate-q">Quest</span><strong class="quest-name">260526_Python_5회차_월말평…</strong></p>
+                    </li>
+                    <li class="q_none">
+                      <span class="quest-status unsubmission">미응시</span>
+                      <p><span class="quest-cate-p">평가</span><strong class="quest-name">260526_Python_10회차_과목평…</strong></p>
+                    </li>
+                    <li class="q_done">
+                      <span class="quest-status done">완료</span>
+                      <p><span class="quest-cate-q">Quest</span><strong class="quest-name">260511_Python_9회차_과목평…</strong></p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- section 3 -->
+        <section class="main-page open-running">
+          <div class="inr-c">
+            <div class="col-md n1">
+              <div class="lst-thumb20">
+                <header>
+                  <h2>학습자료</h2>
+                  <div class="learning-nav">
+                    <button type="button" class="prev" id="slidePrev" aria-label="이전">‹</button>
+                    <button type="button" class="next" id="slideNext" aria-label="다음">›</button>
+                  </div>
+                </header>
+                <div class="learning-wrap">
+                  <div class="swiper-wrapper" id="sliderTrack">
+                    <div class="learning-list">
+                      <div class="learning-thumb thumb--1"></div>
+                      <a href="#" class="learning-title">
+                        <span class="cate">커리큘럼 &gt; 교재</span>
+                        <span class="title">15기_SW_AI 스타트캠프_비전수립_AI디자인사고</span>
+                      </a>
+                    </div>
+                    <div class="learning-list">
+                      <div class="learning-thumb thumb--2"></div>
+                      <a href="#" class="learning-title">
+                        <span class="cate">커리큘럼 &gt; 교재</span>
+                        <span class="title">[SAMPLE] 15기 실전코딩 학습자료</span>
+                        <span class="subject">[SAMPLE] 15기 실전코딩 학습자료</span>
+                      </a>
+                    </div>
+                    <div class="learning-list">
+                      <div class="learning-thumb thumb--3"></div>
+                      <a href="#" class="learning-title">
+                        <span class="cate">커리큘럼 &gt; 교재</span>
+                        <span class="title">[SAMPLE] 15기 실전코딩 OT 1부</span>
+                        <span class="subject">[SAMPLE] 15기 실전코딩 OT 1부</span>
+                      </a>
+                    </div>
+                    <div class="learning-list">
+                      <div class="learning-thumb thumb--4"></div>
+                      <a href="#" class="learning-title">
+                        <span class="cate">커리큘럼 &gt; 교재</span>
+                        <span class="title">15기 배틀샘플 OT 1부</span>
+                        <span class="subject">15기 배틀샘플 OT 1부 PDF 파일 입니다.</span>
+                      </a>
+                    </div>
+                    <div class="learning-list">
+                      <div class="learning-thumb thumb--5"></div>
+                      <a href="#" class="learning-title">
+                        <span class="cate">커리큘럼 &gt; 교재</span>
+                        <span class="title">15기_SW_AI 스타트캠프_자바비전공_0116</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md n2">
+              <div class="lst-thumb20">
+                <header><h2>학습중 이러닝</h2></header>
+                <div class="learning-wrap">
+                  <div class="no-data-img-course-main">
+                    <p><span class="txt">학습중 이러닝이 없습니다</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- section 4 -->
+        <section class="main-page sec4">
+          
+          <div class="inr-c pc-boards">
+            <div class="col-md n1">
+              <article class="lst-type12">
+                <header><h2>소식</h2><span class="more">+</span></header>
+                <ul>
+                  <li><p class="tit"><a href="#" class="t-dot">[CS] 트랜잭션 격리 수준 4가지 (READ…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">IT 자격증 추천 (정보처리기사/SQLD/빅…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">[SAMPLE 생활 백서 ③] 코틀린 한 줄에서…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">나만 알고 싶은 프론트엔드 개발 생산성 툴 BEST 5</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                </ul>
+              </article>
+            </div>
+            <div class="col-md n2">
+              <article class="lst-type12">
+                <header><h2>자유게시판</h2><span class="more">+</span></header>
+                <ul>
+                  <li><p class="tit"><a href="#" class="t-dot">15기 자율 우수프로젝트 수기_F105_창업희망_바…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">15기 자율 우수프로젝트 수기_F101_창업희망_모…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">15기 자율 우수프로젝트 수기_E111_기업연계_[오…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                  <li><p class="tit"><a href="#" class="t-dot">15기 자율 우수프로젝트 수기_D110_기업연계_[오…</a></p><p class="rgh"><span class="writer-ico"></span><span class="txt">운영자</span></p></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 공지사항 -->
+        <div class="notice-bottom">
+          <div class="inr-c">
+            <div class="notice">
+              <h2>공지사항</h2>
+              <div class="notice-list">
+                <ul>
+                  <li><a href="#">16기 실습코치 모집 안내<span class="notice-date">2026.11.26</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- e-book -->
+        <div class="btn-ebook">
+          <a href="#"><span class="right">e-book</span></a>
+        </div>
+
+    <!-- footer -->
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-mark-gray"></span>
+          <span class="logo-text">SAMPLE<br />ACADEMY</span>
+        </div>
+        <div class="footer-body">
+          <ul class="part-list">
+            <li><a href="#">이용약관</a></li>
+            <li><a href="#" class="fc-blue">개인정보처리방침</a></li>
+          </ul>
+          <address>본 사이트의 콘텐츠는 저작권법의 보호를 받는 바 무단 전재, 복사, 배포 등을 금합니다.</address>
+          <div class="copy">Copyright © SAMPLE ACADEMY. All Rights Reserved.</div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

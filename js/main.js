@@ -528,6 +528,34 @@ if (skillItems.length && 'IntersectionObserver' in window) {
   });
 }
 
+const credentialItems = document.querySelectorAll('.credential-list li');
+if (credentialItems.length && 'IntersectionObserver' in window) {
+  const credentialMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const credentialObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-credential-revealed');
+          credentialObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { rootMargin: '0px 0px -40px 0px', threshold: 0.15 },
+  );
+  if (!credentialMotionPreference.matches) {
+    credentialItems.forEach((item) => {
+      item.classList.add('is-credential-reveal-ready');
+      credentialObserver.observe(item);
+    });
+  }
+  credentialMotionPreference.addEventListener('change', () => {
+    if (credentialMotionPreference.matches) {
+      credentialObserver.disconnect();
+      credentialItems.forEach((item) => item.classList.add('is-credential-revealed'));
+    }
+  });
+}
+
 const aboutTexts = document.querySelectorAll('#about .about-intro');
 if (aboutTexts.length && 'IntersectionObserver' in window) {
   const aboutMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
